@@ -1,0 +1,74 @@
+*{box-sizing:border-box}
+:root{--bg:#fafaf7;--fg:#151619;--muted:#54565d;--line:#d5d6d4;--blue:#263fea;color-scheme:light}
+[data-dark]{--bg:#111215;--fg:#fafafa;--muted:#bebfc8;--line:#393b42;--blue:#93a6ff;color-scheme:dark}
+html{scroll-padding-top:22px}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+body{margin:auto;width:min(88%,1216px);background:var(--bg);color:var(--fg);font:16px/1.55 Arial,Helvetica,sans-serif}
+a,button,summary{color:inherit;text-decoration:none;font-weight:600;cursor:pointer}
+a:hover,button:hover,summary:hover{color:var(--blue)}
+:focus-visible{outline:3px solid var(--blue);outline-offset:4px}
+header,.brand,nav,.controls,.actions,.actions a,.label,.row{display:flex;align-items:center}
+header{height:92px;border-bottom:1px solid var(--line);font-size:15px}
+.brand{font-size:21px;letter-spacing:-.05em;gap:12px}
+.brand img{border-radius:50%;object-fit:cover}
+nav{margin-left:auto;gap:36px}
+.controls{margin-left:32px;border-left:1px solid var(--line);padding-left:18px;height:24px}
+button{border:none;background:none;width:44px;height:44px;font:600 14px Arial}
+#theme{font-size:23px}
+#about{display:grid;grid-template-columns:54% 46%;align-items:center;padding:clamp(54px,6.6vw,104px) 0}
+.label,small,.internal{font:500 12px/1.5 'Courier New',monospace;text-transform:uppercase;letter-spacing:.09em}
+i{border-radius:50%;background:var(--blue);width:9px;height:9px;margin-right:10px}
+h1,h2,h3,p,figure{margin:0}
+h1{font-size:min(6.85vw,95px);line-height:1.02;letter-spacing:-.074em;margin:28px 0 24px}
+em{display:block;color:var(--blue);font:italic 1.07em/.99 'Times New Roman',serif;letter-spacing:-.065em}
+p{color:var(--muted);text-wrap:pretty}
+.intro p,#experience p{font-size:clamp(17px,1.36vw,20px);max-width:49ch}
+.actions{gap:28px;margin-top:32px;font-size:15px}
+.actions a{gap:12px;min-height:46px}
+.primary{padding:14px 22px;background:var(--blue);color:var(--bg);border-radius:32px}
+.primary:hover{background:var(--fg);color:var(--bg)}
+figure{margin:-6% -5% -6% -3%;pointer-events:none}
+canvas{display:block;width:100%;height:auto}
+section+section,footer{border-top:1px solid var(--line);padding:48px 0 72px}
+h2{font-size:clamp(34px,3.55vw,52px);line-height:1.1;letter-spacing:-.06em}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2vw;margin:34px 0 54px}
+article{display:flex;flex-direction:column;align-items:flex-start}
+.art{width:100%;position:relative;border-radius:14px;overflow:hidden}
+small{position:absolute;top:16px;left:18px;font-size:11px}
+.blue{background:#243fe7;color:white}
+.dark{background:#19191c;color:#fff}
+.green{background:#cceddb;color:#123629}
+h3{font-size:29px;letter-spacing:-.05em;margin:18px 0 6px}
+details{margin:18px 0 26px;font-size:15px}
+summary{padding:6px 0}
+article>a,.internal{margin-top:auto;color:var(--blue)}
+.internal{color:var(--muted);padding:4px 0}
+.row{border-top:1px solid var(--line);padding:22px 0;font-size:24px;gap:12px}
+.row strong{width:32%;letter-spacing:-.04em}
+.row span{margin-right:auto;font-size:16px;font-weight:400;color:var(--muted)}
+#experience{display:grid;grid-template-columns:1fr 2fr;gap:24px}
+#experience p{max-width:65ch;margin-bottom:20px}
+footer>a{display:inline-block;font-size:min(6vw,80px);letter-spacing:-.06em;margin-top:18px}
+@media(max-width:850px){
+.grid{grid-template-columns:1fr 1fr;gap:38px 24px}
+nav{gap:16px}
+.controls{margin-left:14px;padding-left:6px}
+}
+@media(max-width:700px){
+header{height:auto;flex-wrap:wrap;padding:16px 0 10px}
+.brand{font-size:19px}
+.controls{margin-left:auto;border:0;padding:0}
+nav{order:3;width:100%;justify-content:space-between;margin-top:10px}
+nav a{padding:8px 0}
+#about,.grid,#experience{grid-template-columns:1fr}
+#about{padding:44px 0 24px}
+h1{font-size:11.85vw;margin:20px 0}
+figure{margin:20px auto 0;width:min(94%,400px)}
+.actions{font-size:14px;gap:18px}
+.actions a{gap:7px}
+.primary{padding:12px 16px}
+section+section,footer{padding:32px 0 46px}
+.row{display:grid;grid-template-columns:1fr auto;gap:4px}
+.row span{grid-row:2}
+footer>a{font-size:7vw}
+}
