@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Adam Snihur | Systemy agentowe i produkty AI</title>
-<meta name="description" content="Portfolio Adama Snihura. Jak wykorzystuję agentów AI w SEO, montażu wideo i tworzeniu produktów cyfrowych.">
+<meta name="description" content="Portfolio Adama Snihura. Jak wykorzystuję agentów AI w gastronomii, SEO i montażu wideo.">
 <link rel="icon" href="assets/avatar-adam-systems.jpg">
 <link rel="stylesheet" href="portfolio.css">
 <script>
@@ -26,7 +26,7 @@ root.dataset.theme=saved('theme')||'system';
 <div class="intro">
 <div class="label"><i></i>Technical Product Manager</div>
 <h1><span data-en="I build systems">Buduję systemy</span> <em data-en="with AI agents.">z agentami AI.</em></h1>
-<p data-en="I turn recurring tasks into tools for search analytics, video editing and reporting. I decide what agents can do on their own and where I need to review the result.">Tworzę narzędzia do analizy ruchu z Google, montażu filmów i raportowania. Ustalam, co agent może zrobić sam, a kiedy potrzebuje mojej decyzji.</p>
+<p data-en="I build Ahilio for restaurant owners and tools for search analytics and video editing. I decide what agents can do on their own and where I need to review the result.">Buduję Ahilio dla restauratorów. Tworzę też narzędzia do analizy ruchu z Google i montażu filmów. Ustalam, co agent może zrobić sam, a kiedy potrzebuje mojej decyzji.</p>
 <div class="actions"><a class="primary" href="#projects"><span data-en="Explore work">Zobacz projekty</span> ↓</a>
 <a class="cv" href="assets/CV_AdamSnihur_PL.pdf" data-url="assets/Adam_Snihur_CV_EN.pdf" download><span data-en="Download CV">Pobierz CV</span> <svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M10 1v12m-5-5 5 5 5-5M2 13v5h16v-5"/></svg></a></div>
 </div>
@@ -34,31 +34,52 @@ root.dataset.theme=saved('theme')||'system';
 </section>
 <section id="projects">
 <h2 data-en="Selected work">Wybrane projekty</h2>
+<article class="feature">
+<div>
+<div class="label" data-en="01 / Restaurant operations">01 / Gastronomia</div>
+<h3>Ahilio</h3>
+<p data-en="A supplier raises prices. Which dishes need a second look? I built Ahilio to connect recipes and purchase prices with sales from the till.">Dostawca podnosi ceny. Którym daniom trzeba się przyjrzeć? W Ahilio łączę receptury i ceny zakupu ze sprzedażą z kasy.</p>
+<p data-en="Ahilio calculates ingredient costs per serving. Its AI consultant suggests a specific action and estimates the financial impact. The restaurant owner decides whether to change the price, the recipe or the supplier.">Ahilio przelicza koszt składników na porcję. Konsultant AI proponuje konkretne działanie i szacuje jego efekt w złotych. Restaurator decyduje, czy zmienić cenę, recepturę lub dostawcę.</p>
+<a href="https://www.ahilio.io/"><span data-en="Explore Ahilio">Zobacz Ahilio</span> ↗</a>
+</div>
+<div class="demo">
+<div class="label" data-en="Simulation / Sample data">Symulacja / Dane przykładowe</div>
+<h4 data-en="What if ingredients cost more?">Co jeśli składniki zdrożeją?</h4>
+<div class="pair"><label for="cost" data-en="Ingredient cost per serving">Koszt składników na porcję</label><b id="amount"></b></div>
+<input type="range" min="6" max="24" step="0.5" value="15" id="cost">
+<p data-en="At a net menu price of PLN 40, ingredients account for">Przy cenie dania 40 zł netto składniki stanowią</p>
+<output for="cost"><strong id="ratio"></strong><span id="target"></span></output>
+</div>
+</article>
 <div class="grid">
 <article>
-<div class="art blue"><canvas width="820" height="430" id="chart"></canvas><small>01 / SEO OPS</small></div>
+<div class="art blue"><canvas width="820" height="430" id="chart"></canvas><small>02 / SEO OPS</small></div>
 <h3>Aerfield</h3>
 <p data-en="A daily Search Console check flags pages losing clicks and suggests changes. I can revisit the same queries after the edit.">Agent codziennie sprawdza dane z Search Console. Wskazuje strony tracące kliknięcia i proponuje poprawki. Po zmianie wracam do wyników tych samych zapytań.</p>
 <details><summary data-en="How I check a change">Jak sprawdzam efekt</summary><p data-en="For a page with steady impressions and fewer clicks, I review the search snippet. After 14 days I compare clicks and rankings, checking whether the position also changed.">Jeśli liczba wyświetleń jest stabilna, a kliknięć ubywa, sprawdzam tytuł i opis w wyszukiwarce. Po 14 dniach porównuję kliknięcia i pozycję strony, bo sama zmiana pozycji może wpłynąć na wynik.</p></details>
 <a href="https://aerfield.pl/"><span data-en="Visit Aerfield">Zobacz Aerfield</span> ↗</a>
 </article>
 <article>
-<div class="art dark"><canvas width="820" height="430" id="wave"></canvas><small>02 / VIDEO</small></div>
+<div class="art dark"><canvas width="820" height="430" id="wave"></canvas><small>03 / VIDEO</small></div>
 <h3>Montage Agent</h3>
 <p data-en="I built a video editing assistant that keeps raw footage, graphics and review cuts separate. It checks audio levels and the exported file before I watch the final cut.">Zbudowałem agenta do montażu filmów. Rozdziela nagrania, grafiki i wersje do oceny. Zanim obejrzę gotowy materiał, sprawdza poziom dźwięku i parametry eksportu.</p>
 <details><summary data-en="What happens before export">Co sprawdzam przed publikacją</summary><p data-en="For YouTube, I target −14 LUFS and a true peak of at most −1.5 dBTP. The agent measures the rendered file. I review the pacing, cuts and clarity of speech.">Dla YouTube ustawiam cel −14 LUFS i szczyt do −1,5 dBTP. Agent mierzy dźwięk po renderze. Ja oceniam tempo, miejsca cięć i zrozumiałość mowy.</p></details>
 <span class="internal" data-en="Internal tool">Narzędzie wewnętrzne</span>
 </article>
-<article>
-<div class="art green"><canvas width="820" height="430" id="layers"></canvas><small>03 / FINTECH</small></div>
-<h3>Assetlo</h3>
-<p data-en="An investment tracker with weekly AI summaries. I designed the report around the assets a person holds, so they can see which events relate to their portfolio.">W aplikacji do śledzenia inwestycji zaprojektowałem tygodniowe raporty AI. Punktem wyjścia jest skład portfela. Użytkownik widzi, które wydarzenia dotyczą jego aktywów.</p>
-<details><summary data-en="How I scope the report">Jak ustalam zakres raportu</summary><p data-en="I separate dated events, such as a dividend payment, from the AI summary. The calendar answers when, the report explains what happened during the week.">Oddzielam konkretne daty, takie jak wypłata dywidendy, od podsumowania AI. Kalendarz pokazuje terminy, a raport opisuje wydarzenia z minionego tygodnia.</p></details>
-<a href="https://assetlo.vercel.app/"><span data-en="Visit Assetlo">Zobacz Assetlo</span> ↗</a>
-</article>
 </div>
-<a class="row" href="https://www.ahilio.io/"><strong>Ahilio</strong><span data-en="Food cost control for restaurants">Kontrola kosztów surowców w gastronomii</span>↗</a>
-<a class="row" href="https://adamsnihur.github.io/lyceum-machine-learning/"><strong>Lyceum</strong><span data-en="Interactive introduction to machine learning">Interaktywny kurs podstaw uczenia maszynowego</span>↗</a>
+</section>
+<section id="library">
+<h2 data-en="Courses and publications">Kursy i opracowania</h2>
+<p data-en="Explore my interactive courses and longer studies. All four are available in Polish.">Tu możesz przejść od razu do lekcji, eksperymentu lub lektury. Wszystkie materiały są po polsku.</p>
+<a class="row" href="https://adamsnihur.github.io/lyceum-machine-learning/"><strong data-en="Machine learning">Uczenie maszynowe</strong><span data-en="Lyceum · How models handle unseen data">Lyceum · Jak model radzi sobie z nowymi danymi</span>↗</a>
+<a class="row" href="https://adamsnihur.github.io/lyceum-game-theory/"><strong data-en="Game theory">Teoria gier</strong><span data-en="Lyceum · Decisions that depend on other players">Lyceum · Decyzje zależne od wyborów innych graczy</span>↗</a>
+<a class="row" href="https://adamsnihur.github.io/kursy/podstawy-ogolnej-teorii-wzglednosci/"><strong data-en="Relativity">Teoria względności</strong><span data-en="Course · Introduction to general relativity">Kurs · Podstawy ogólnej teorii względności</span>↗</a>
+<a class="row" href="https://adamsnihur.github.io/opracowania/historia_francji/"><strong data-en="History of France">Dzieje Francji</strong><span data-en="Historical study">Opracowanie historyczne</span>↗</a>
+</section>
+<section id="archive">
+<h2 data-en="Earlier work">Wcześniejsze projekty</h2>
+<a class="row" href="https://assetlo.vercel.app/"><strong>Assetlo</strong><span data-en="Investment tracker with weekly AI summaries">Śledzenie inwestycji i tygodniowe raporty AI</span>↗</a>
+
 </section>
 <section id="experience">
 <h2 data-en="About me">O mnie</h2>
