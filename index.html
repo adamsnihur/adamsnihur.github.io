@@ -5,32 +5,43 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Adam Snihur | Systemy agentowe i produkty AI</title>
 <meta name="description" content="Portfolio Adama Snihura. Jak wykorzystuję agentów AI w gastronomii, SEO i montażu wideo.">
-<link rel="icon" href="assets/avatar-adam-systems.jpg">
+<link rel="canonical" href="https://adamsnihur.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Adam Snihur | Systemy agentowe i produkty AI">
+<meta property="og:description" content="Portfolio Adama Snihura. Jak wykorzystuję agentów AI w gastronomii, SEO i montażu wideo.">
+<meta property="og:url" content="https://adamsnihur.github.io/">
+<meta property="og:image" content="https://adamsnihur.github.io/assets/avatar-adam-systems.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/avatar-adam-systems-128.jpg">
+<link rel="apple-touch-icon" href="assets/avatar-adam-systems.jpg">
 <link rel="stylesheet" href="portfolio.css">
 <script>
 function saved(key){try{return localStorage.getItem(key)}catch{return null}}
 const root=document.documentElement;
 const lang=new URLSearchParams(location.search).get('lang') || (location.hash==='#en'?'en':saved('lang'));
 if(lang==='en')root.lang='en';
-root.dataset.theme=saved('theme')||'system';
+const mode=saved('theme')||'system';
+root.dataset.theme=mode;
+if(mode==='dark'||(mode==='system'&&matchMedia('(prefers-color-scheme:dark)').matches))root.setAttribute('data-dark','');
 </script>
 </head>
 <body id="top">
+<a class="skip" href="#main-heading" data-en="Skip to content">Przejdź do treści</a>
 <header>
-<a class="brand" href="#top"><img src="assets/avatar-adam-systems.jpg" width="42" height="42" alt="">Adam Snihur</a>
-<nav><a href="#projects" data-en="Work">Projekty</a><a href="#experience" data-en="About">O mnie</a><a href="#contact" data-en="Contact">Kontakt</a></nav>
-<div class="controls"><button id="theme" aria-label="Motyw">◐</button><button id="language" data-en="PL" lang="en">EN</button></div>
+<a class="brand" href="#top"><picture><source srcset="assets/avatar-adam-systems-128.webp" type="image/webp"><img src="assets/avatar-adam-systems-128.jpg" width="42" height="42" fetchpriority="high" decoding="async" alt=""></picture>Adam Snihur</a>
+<nav aria-label="Główna"><a href="#projects" data-en="Work">Projekty</a><a href="#experience" data-en="About">O mnie</a><a href="#contact" data-en="Contact">Kontakt</a></nav>
+<div class="controls"><button id="theme" aria-label="Motyw">◐</button><button id="language" data-en="PL" lang="en" aria-label="Switch to English">EN</button></div>
 </header>
 <main>
 <section id="about">
 <div class="intro">
 <div class="label"><i></i>Technical Product Manager</div>
-<h1><span data-en="I build systems">Buduję systemy</span> <em data-en="with AI agents.">z agentami AI.</em></h1>
+<h1 id="main-heading" tabindex="-1"><span data-en="I build systems">Buduję systemy</span> <em data-en="with AI agents.">z agentami AI.</em></h1>
 <p data-en="I build Ahilio for restaurant owners and tools for search analytics and video editing. I decide what agents can do on their own and where I need to review the result.">Buduję Ahilio dla restauratorów. Tworzę też narzędzia do analizy ruchu z Google i montażu filmów. Ustalam, co agent może zrobić sam, a kiedy potrzebuje mojej decyzji.</p>
 <div class="actions"><a class="primary" href="#projects"><span data-en="Explore work">Zobacz projekty</span> ↓</a>
 <a class="cv" href="assets/CV_AdamSnihur_PL.pdf" data-url="assets/Adam_Snihur_CV_EN.pdf" download><span data-en="Download CV">Pobierz CV</span> <svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M10 1v12m-5-5 5 5 5-5M2 13v5h16v-5"/></svg></a></div>
 </div>
-<figure aria-hidden="true"><canvas id="knot" width="1200" height="1000"></canvas></figure>
+<figure class="knot-stage"><canvas id="knot" width="1200" height="1000" aria-hidden="true"></canvas><button id="knot-toggle" class="knot-toggle" type="button" aria-label="Wstrzymaj animację" title="Wstrzymaj animację"><svg width="14" height="14" viewBox="0 0 14 14" fill="currentColor" aria-hidden="true"><rect x="2.5" y="2" width="3" height="10" rx="0.8"/><rect x="8.5" y="2" width="3" height="10" rx="0.8"/></svg></button></figure>
 </section>
 <section id="projects">
 <h2 data-en="Selected work">Wybrane projekty</h2>

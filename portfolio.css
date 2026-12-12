@@ -7,11 +7,14 @@ body{margin:auto;width:min(88%,1216px);background:var(--bg);color:var(--fg);font
 a,button,summary{color:inherit;text-decoration:none;font-weight:600;cursor:pointer}
 a:hover,button:hover,summary:hover{color:var(--blue)}
 :focus-visible{outline:3px solid var(--blue);outline-offset:4px}
+.skip{position:absolute;left:-9999px;top:12px;z-index:10;padding:10px 16px;border-radius:24px;background:var(--blue);color:var(--bg);font-size:14px}
+.skip:focus{left:16px}
 header,.brand,nav,.controls,.actions,.actions a,.label,.row{display:flex;align-items:center}
 header{height:92px;border-bottom:1px solid var(--line);font-size:15px}
-.brand{font-size:21px;letter-spacing:-.05em;gap:12px}
-.brand img{border-radius:50%;object-fit:cover}
+.brand{font-size:21px;letter-spacing:-.05em;gap:12px;min-height:44px}
+.brand img{border-radius:50%;object-fit:cover;display:block}
 nav{margin-left:auto;gap:36px}
+nav a{display:inline-flex;align-items:center;min-height:44px}
 .controls{margin-left:32px;border-left:1px solid var(--line);padding-left:18px;height:24px}
 button{border:none;background:none;width:44px;height:44px;font:600 14px Arial}
 #theme{font-size:23px}
@@ -27,8 +30,11 @@ p{color:var(--muted);text-wrap:pretty}
 .actions a{gap:12px;min-height:46px}
 .primary{padding:14px 22px;background:var(--blue);color:var(--bg);border-radius:32px}
 .primary:hover{background:var(--fg);color:var(--bg)}
-figure{margin:-6% -5% -6% -3%;pointer-events:none}
+figure{position:relative;margin:-6% -5% -6% -3%;pointer-events:none}
 canvas{display:block;width:100%;height:auto}
+.knot-toggle{position:absolute;right:4%;bottom:4%;pointer-events:auto;display:grid;place-items:center;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--bg);color:var(--muted);opacity:.72;transition:color .2s,border-color .2s,opacity .2s}
+.knot-toggle:hover,.knot-toggle:focus-visible{color:var(--blue);border-color:var(--blue);opacity:1}
+@media(prefers-reduced-motion:no-preference){.knot-toggle{transition:color .2s,border-color .2s,opacity .2s,transform .2s cubic-bezier(.22,1,.36,1)}.knot-toggle:active{transform:scale(.95)}}
 section+section,footer{border-top:1px solid var(--line);padding:48px 0 72px}
 h2{font-size:clamp(34px,3.55vw,52px);line-height:1.1;letter-spacing:-.06em}
 .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:2vw;margin:34px 0 54px}
@@ -41,8 +47,9 @@ small{position:absolute;top:16px;left:18px;font-size:11px}
 h3{font-size:29px;letter-spacing:-.05em;margin:18px 0 6px}
 details{margin:18px 0 26px;font-size:15px}
 summary{padding:6px 0}
-article>a,.internal{margin-top:auto;color:var(--blue)}
-.internal{color:var(--muted);padding:4px 0}
+article>a,.feature a,#experience a{display:inline-flex;align-items:center;gap:6px;min-height:28px;padding:4px 0;color:var(--blue)}
+article>a{margin-top:auto}
+.internal{margin-top:auto;color:var(--muted);padding:4px 0}
 .row{border-top:1px solid var(--line);padding:22px 0;font-size:24px;gap:12px}
 .row strong{width:32%;letter-spacing:-.04em}
 .row span{margin-right:auto;font-size:16px;font-weight:400;color:var(--muted)}
@@ -90,4 +97,4 @@ output strong{display:block;font-size:52px;line-height:1.3;letter-spacing:-.06em
 #archive{padding-bottom:32px}
 .row strong{flex-shrink:0}
 @media(max-width:850px){.feature{grid-template-columns:1fr;gap:26px}}
-@media(max-width:700px){.row strong{width:auto}.feature{margin:28px 0 40px}.pair{font-size:14px}}
+@media(max-width:700px){.row strong{width:auto}.feature{margin:28px 0 40px}.pair{font-size:14px}article>a,.feature a,#experience a{min-height:44px}}
